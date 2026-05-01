@@ -1,0 +1,172 @@
+body {
+    background-color: #b697c9;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+    margin: 0;
+}
+ 
+.portfolio-container {
+    max-width: 700px;
+    text-align: center;
+}
+ 
+ 
+h1 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+ 
+.label {
+    color: #00ff40;
+    font-weight: bold;
+}
+ 
+.highlight {
+    color: #00ff40;
+    font-weight: bold;
+}
+ 
+.info-section p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+ 
+.bio-section {
+    margin: 40px 0;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+ 
+/* Skills Section */
+.skills-title {
+    color: #00ff40;
+    text-align: left;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px rgba(30, 255, 0, 0.801);
+}
+ 
+.skill {
+    text-align: left;
+    margin-bottom: 20px;
+}
+ 
+.skill p {
+    color: #00ff40;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+ 
+/* Progress Bar Styling */
+.progress-bar {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 15px;
+    height: 14px;
+    overflow: hidden;
+}
+ 
+.progress {
+    height: 100%;
+    background: linear-gradient(90deg, #0093E9 0%, #80D0C7 100%);
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.6);
+    border-radius: 15px;
+}:root {
+    --bg-color: #0F172A;
+    --card-bg: #111;
+    --accent-color: #22D3EE;
+    --text-color: #E2E8F0;
+}
+ 
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+ 
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+ 
+ 
+.glow-text {
+    color: var(--accent-color);
+    text-shadow: 0 0 20px rgb(252, 252, 252);
+    font-size: 3rem;
+    margin-bottom: 0;
+}
+ 
+.section-title {
+    color: var(--accent-color);
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+ 
+.cyan { color: var(--accent-color); font-weight: bold; }
+ 
+.highlight {
+    background: rgba(0, 242, 255, 0.1);
+    color: var(--accent-color);
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+ 
+.card {
+    background: var(--card-bg);
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #222;
+}
+ 
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+ 
+.skill-tag {
+    display: inline-block;
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin: 5px;
+    font-size: 0.9rem;
+}
+ 
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+ 
+.project-item {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    border-left: 4px solid var(--accent-color);
+}
+ 
+.project-item:hover {
+    transform: translateY(-5px);
+    background: #222;
+}
+ 
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
